@@ -1,1 +1,27 @@
 @import "tailwindcss";
+@import "./Fonts.module.css";
+@theme {
+  --font-fontello: fontello;
+  --font-IranSans-FaNum: IranSans-FaNum;
+  --font-Shabnam-Bold: Shabnam-Bold;
+  --font-Shabnam-FD: Shabnam-FD;
+  --font-Shabnam-Medium: Shabnam-Medium;
+  --font-Shabnam: Shabnam;
+  --color-cart: #fe5f55;
+  --color-cart-hover: #0a295a;
+}
+@layer base {
+  body {
+    @apply font-Shabnam;
+  }
+}
+@layer components {
+  .nav-item {
+    @apply transition-all hover:text-cart border-b-3 border-b-transparent pb-3 hover:border-b-cart;
+  }
+}
+@layer utilities {
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+}
