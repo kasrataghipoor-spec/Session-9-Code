@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./Fonts.module.css";
-@plugin 'tailwind-scrollbar';
+
+
 @theme {
   --font-fontello: fontello;
   --font-IranSans-FaNum: IranSans-FaNum;
