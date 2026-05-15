@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "tailwind-scrollbar": "^4.0.2",
     "vite": "^8.0.12"
   },
   "dependencies": {
